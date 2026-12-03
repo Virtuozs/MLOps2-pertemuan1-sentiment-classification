@@ -1,5 +1,8 @@
 # Video Games Reviews: Sentiment Classification
 
+Nama    : Taufiqurrahman
+NIM     : 24130500005 
+
 ## Overview
 
 This project classifies Amazon product reviews as negative or positive, so that complaints can be found without reading every review.
